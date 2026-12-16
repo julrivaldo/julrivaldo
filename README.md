@@ -35,6 +35,3 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 </p>
 
 ---
-<p align="center">
-  <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/stack-donut.svg" alt="Core Focus Distribution" />
-</p>
