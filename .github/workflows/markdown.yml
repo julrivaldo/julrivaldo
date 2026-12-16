@@ -23,7 +23,7 @@ jobs:
           config_timezone: Asia/Jakarta
           config_twemoji: yes
           config_display: large
-          config_order: header, activity, habits, languages, isocalendar, base
+          config_order: base, header, activity, habits, languages, isocalendar
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           plugin_habits: yes
