@@ -38,8 +38,6 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 
 ### 🔄 System Architecture Flow
 
-### 🔄 System Architecture Flow
-
 ```text
 [React Native / Web Client]
             │
