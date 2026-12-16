@@ -35,3 +35,13 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 
 ### 📊 Activity & Metrics
 <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/github-metrics.svg" width="100%" alt="GitHub Metrics" />
+
+### 🔄 System Architecture Flow
+
+```mermaid
+flowchart LR
+    A[React Native / Web Client] --> B[REST / SOAP API]
+    B --> C[(PostgreSQL / MySQL)]
+    B --> D[(Redis Cache)]
+    B --> E[External Integrations]
+```
