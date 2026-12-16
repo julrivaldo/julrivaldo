@@ -29,7 +29,9 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 ---
 
 ### 📊 Activity & Metrics
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/habits-chart-green.svg" width="100%" alt="Coding Habits & Activity Chart" />
+</p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/github-metrics.svg" width="100%" alt="GitHub Metrics" />
 </p>
