@@ -31,6 +31,3 @@ jobs:
           plugin_languages_analysis_timeout: 15
           plugin_languages_sections: most-used, recent-activity
           plugin_languages_colors: github
-          plugin_pagespeed: yes
-          plugin_pagespeed_url: https://contoh-website-kamu.com
-          plugin_pagespeed_detailed: no
