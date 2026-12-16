@@ -31,6 +31,5 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=julrivaldo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://streak-stats.demolab.com?user=julrivaldo&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com?user=julrivaldo&theme=tokyonight&hide_border=true" height="175" />
 </p>
