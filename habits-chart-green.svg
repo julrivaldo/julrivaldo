@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="210" viewBox="0 0 520 210">
+  <rect width="520" height="210" rx="10" fill="#0d1117" stroke="#30363d" />
+  <text x="24" y="34" fill="#e6edf3" font-family="Arial, sans-serif" font-size="16" font-weight="bold">
+    Core Focus Distribution
+  </text>
+
+  
+  <circle cx="115" cy="122" r="58" fill="none" stroke="#21262d" stroke-width="22" />
+  
+  <circle cx="115" cy="122" r="58" fill="none" stroke="#ff2d20" stroke-width="22" stroke-dasharray="145.8 364.4" stroke-dashoffset="0" transform="rotate(-90 115 122)" />
+  
+  <circle cx="115" cy="122" r="58" fill="none" stroke="#61dafb" stroke-width="22" stroke-dasharray="109.3 364.4" stroke-dashoffset="-145.8" transform="rotate(-90 115 122)" />
+  
+  <circle cx="115" cy="122" r="58" fill="none" stroke="#336791" stroke-width="22" stroke-dasharray="72.9 364.4" stroke-dashoffset="-255.1" transform="rotate(-90 115 122)" />
+  
+  <circle cx="115" cy="122" r="58" fill="none" stroke="#2496ed" stroke-width="22" stroke-dasharray="36.4 364.4" stroke-dashoffset="-328.0" transform="rotate(-90 115 122)" />
+
+  <text x="115" y="118" text-anchor="middle" fill="#e6edf3" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Full Stack</text>
+  <text x="115" y="136" text-anchor="middle" fill="#8b949e" font-family="Arial, sans-serif" font-size="10">Web &amp; Mobile</text>
+
+  
+  <rect x="220" y="72" width="12" height="12" rx="2" fill="#ff2d20" />
+  <text x="240" y="83" fill="#e6edf3" font-family="Arial, sans-serif" font-size="13">Backend &amp; APIs (40%)</text>
+
+  <rect x="220" y="98" width="12" height="12" rx="2" fill="#61dafb" />
+  <text x="240" y="109" fill="#e6edf3" font-family="Arial, sans-serif" font-size="13">Frontend &amp; Mobile (30%)</text>
+
+  <rect x="220" y="124" width="12" height="12" rx="2" fill="#336791" />
+  <text x="240" y="135" fill="#e6edf3" font-family="Arial, sans-serif" font-size="13">Database &amp; Cache (20%)</text>
+
+  <rect x="220" y="150" width="12" height="12" rx="2" fill="#2496ed" />
+  <text x="240" y="161" fill="#e6edf3" font-family="Arial, sans-serif" font-size="13">Docker, Git &amp; Integrations (10%)</text>
+</svg>
