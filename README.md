@@ -32,8 +32,8 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=julrivaldo&theme=tokyonight&hide_border=true" height="175" />
 </p>
-### 📊 Activity & Metrics
 
+### 📊 Activity & Metrics
 <p align="center">
   <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/github-metrics.svg" alt="GitHub Metrics" />
 </p>
