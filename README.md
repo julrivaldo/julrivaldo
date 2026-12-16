@@ -38,10 +38,13 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 
 ### 🔄 System Architecture Flow
 
-```mermaid
-flowchart LR
-    A[React Native / Web Client] --> B[REST / SOAP API]
-    B --> C[(PostgreSQL / MySQL)]
-    B --> D[(Redis Cache)]
-    B --> E[External Integrations]
-```
+### 🔄 System Architecture Flow
+
+```text
+[React Native / Web Client]
+            │
+            ▼
+   [REST / SOAP API]
+     ├──► [(PostgreSQL / MySQL)]
+     ├──► [(Redis Cache)]
+     └──► [External Integrations]
