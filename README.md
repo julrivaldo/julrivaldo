@@ -2,21 +2,24 @@
 
 Full Stack Web & Mobile Developer specializing in enterprise operational systems, port & logistics integrations, and scalable APIs.
 
----
-
-### 📊 Activity & Metrics
+<!-- 1. IDENTITAS UTAMA DI PALING ATAS -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/habits-chart-green.svg" width="100%" alt="Coding Habits & Activity Chart" />
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/github-metrics.svg" width="100%" alt="GitHub Metrics" />
+  <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.classic.svg" width="100%" alt="Profile Header" />
 </p>
 
----
+<!-- 2. BARIS TENGAH: 2 KOLOM (CHART HABITS & KALENDER 3D) -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/habits-chart-green.svg" width="100%" alt="Coding Habits Chart" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.isocalendar.fullyear.svg" width="100%" alt="Isocalendar 3D" />
+    </td>
+  </tr>
+</table>
 
-### 🛠️ Tech Stack & Topics
-
+<!-- 3. TECH STACK & TOPICS -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.topics.icons.svg" width="100%" alt="Starred Topics & Tech Icons" />
+  <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.topics.icons.svg" width="100%" alt="Tech Stack & Topics" />
 </p>
-
