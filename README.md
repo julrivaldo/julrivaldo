@@ -35,23 +35,6 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 </p>
 
 ---
-
-### 🔄 System Architecture Flow
-
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│                         LAYER 1: CLIENT & GATEWAY                       │
-│                                                                         │
-│   [React Native Mobile App] ──┐                                         │
-│                               ├──► [REST / SOAP API Gateway]            │
-│   [Web Admin / Dashboard]   ──┘                                         │
-└────────────────────────────────────────┬────────────────────────────────┘
-                                         │
-                                         ▼
-┌─────────────────────────────────────────────────────────────────────────┐
-│                   LAYER 2: CORE SERVICES, DATA & EXTERNAL               │
-│                                                                         │
-│   [Business Logic & Auth] ──┬──► [(PostgreSQL / MySQL)]                 │
-│                             ├──► [(Redis Cache)]                        │
-│                             └──► [External Port / Logistics / APIs]     │
-└─────────────────────────────────────────────────────────────────────────┘
+<p align="center">
+  <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/stack-donut.svg" alt="Core Focus Distribution" />
+</p>
