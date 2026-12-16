@@ -30,5 +30,5 @@ jobs:
           plugin_habits_facts: yes
           plugin_languages: yes
           plugin_languages_analysis_timeout: 15
-          plugin_languages_sections: most-used
-          plugin_achievements: no
+          plugin_languages_sections: most-used, recent-activity
+          plugin_languages_colors: github
