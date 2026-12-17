@@ -11,9 +11,9 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.stars.svg" width="100%" alt="Coding Habits & Activity Chart" />
-      <br /><br />
       <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.starlists.languages.svg" width="100%" alt="Overall Users Reactions" />
+      <br /><br />
+      <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.stars.svg" width="100%" alt="Coding Habits & Activity Chart" />
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.pagespeed.svg" width="100%" alt="Isocalendar 3D" />
