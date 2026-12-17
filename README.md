@@ -7,11 +7,11 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
   <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.classic.svg" width="100%" alt="Profile Header" />
 </p>
 
-<!-- 2. BARIS TENGAH: 2 KOLOM (CHART HABITS & KALENDER 3D) -->
+<!-- 2. BARIS TENGAH: 2 KOLOM (CHART HABITS ASLI DI KIRI & KALENDER 3D DI KANAN) -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/habits-chart-green.svg" width="100%" alt="Coding Habits Chart" />
+      <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.habits.charts.svg" width="100%" alt="Recent Coding Habits Charts" />
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.isocalendar.fullyear.svg" width="100%" alt="Isocalendar 3D" />
