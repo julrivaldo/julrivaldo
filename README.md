@@ -9,40 +9,27 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
   </a>
 </p>
 
-<br />
-
-<!-- 2. METRICS TENGAH (TANPA KOTAK TABLE) -->
-<p align="center">
-  <a href="#">
-    <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.starlists.languages.svg" width="47%" alt="7 Star Lists & Languages" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#">
-    <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.pagespeed.svg" width="47%" alt="PageSpeed Insights" />
-  </a>
-  <br /><br />
-  <a href="#">
-    <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.reactions.svg" width="47%" alt="Overall Users Reactions" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#">
-    <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.followup.indepth.svg" width="47%" alt="Overall Issues and Pull Requests Status" />
-  </a>
-  <br /><br />
-  <a href="#">
-    <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.stars.svg" width="47%" alt="Recently Starred Repositories" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="#">
-    <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/habits-chart-green.svg" width="47%" alt="Coding Habits & Activity Chart" />
-  </a>
-  <br /><br />
-  <a href="#">
-    <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.sponsors.svg" width="47%" alt="Sponsor Me" />
-  </a>
-</p>
-
-<br />
+<!-- 2. BARIS TENGAH: 2 KOLOM SEJAJAR -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.starlists.languages.svg" width="100%" alt="7 Star Lists & Languages" /></a>
+      <br /><br />
+      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.reactions.svg" width="100%" alt="Overall Users Reactions" /></a>
+      <br /><br />
+      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.stars.svg" width="100%" alt="Recently Starred Repositories" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.pagespeed.svg" width="100%" alt="PageSpeed Insights" /></a>
+      <br /><br />
+      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.followup.indepth.svg" width="100%" alt="Overall Issues and Pull Requests Status" /></a>
+      <br /><br />
+      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/habits-chart-green.svg" width="100%" alt="Coding Habits & Activity Chart" /></a>
+      <br /><br />
+      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.sponsors.svg" width="100%" alt="Sponsor Me" /></a>
+    </td>
+  </tr>
+</table>
 
 <!-- 3. TECH STACK & TOPICS -->
 <p align="center">
