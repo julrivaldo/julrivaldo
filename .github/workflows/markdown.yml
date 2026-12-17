@@ -31,10 +31,9 @@ jobs:
           template: classic
           base: ""
           config_timezone: Asia/Jakarta
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_charts: yes
-          filename: metrics.plugin.habits.charts.svg
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          filename: metrics.plugin.isocalendar.fullyear.svg
 
       - uses: lowlighter/metrics@latest
         with:
@@ -43,6 +42,6 @@ jobs:
           template: classic
           base: ""
           config_timezone: Asia/Jakarta
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          filename: metrics.plugin.isocalendar.fullyear.svg
+          plugin_followup: yes
+          plugin_followup_indepth: yes
+          filename: metrics.plugin.followup.indepth.svg
