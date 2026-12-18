@@ -3,15 +3,13 @@
 Full Stack Web & Mobile Developer specializing in enterprise operational systems, port & logistics integrations, and scalable APIs.
 
 <!-- 1. IDENTITAS UTAMA DI PALING ATAS -->
-<table>
-  <tr>
-    <td width="100%" valign="top">
-      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.classic.svg" width="100%" alt="Profile Header" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="#">
+    <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.classic.svg" width="100%" alt="Profile Header" />
+  </a>
+</p>
 
-<!-- 2. BARIS TENGAH: 2 KOLOM SEJAJAR -->
+<!-- 2. BARIS TENGAH: 2 KOLOM SEJAJAR + 3. TECH STACK & TOPICS FULL DI BAWAH -->
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -31,12 +29,8 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
       <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.sponsors.svg" width="100%" alt="Sponsor Me" /></a>
     </td>
   </tr>
-</table>
-
-<!-- 3. TECH STACK & TOPICS -->
-<table>
   <tr>
-    <td width="100%" valign="top">
+    <td colspan="2" valign="top">
       <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.topics.icons.svg" width="100%" alt="Starred Topics & Tech Stack" /></a>
     </td>
   </tr>
