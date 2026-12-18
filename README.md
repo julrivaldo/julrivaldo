@@ -18,6 +18,7 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
       <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.reactions.svg" width="100%" alt="Overall Users Reactions" /></a>
       <br /><br />
       <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.stars.svg" width="100%" alt="Recently Starred Repositories" /></a>
+      <br />
     </td>
     <td width="50%" valign="top">
       <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.pagespeed.svg" width="100%" alt="PageSpeed Insights" /></a>
@@ -27,12 +28,13 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
       <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/habits-chart-green.svg" width="100%" alt="Coding Habits & Activity Chart" /></a>
       <br /><br />
       <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.sponsors.svg" width="100%" alt="Sponsor Me" /></a>
+      <br />
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <p align="center">
-        <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.topics.icons.svg" width="90%" alt="Starred Topics & Tech Stack" /></a>
+        <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.topics.icons.svg" width="96%" alt="Starred Topics & Tech Stack" /></a>
       </p>
     </td>
   </tr>
