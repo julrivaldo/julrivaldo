@@ -31,7 +31,9 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.topics.icons.svg" width="100%" alt="Starred Topics & Tech Stack" /></a>
+      <p align="center">
+        <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.topics.icons.svg" width="90%" alt="Starred Topics & Tech Stack" /></a>
+      </p>
     </td>
   </tr>
 </table>
