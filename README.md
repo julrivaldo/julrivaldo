@@ -3,11 +3,13 @@
 Full Stack Web & Mobile Developer specializing in enterprise operational systems, port & logistics integrations, and scalable APIs.
 
 <!-- 1. IDENTITAS UTAMA DI PALING ATAS -->
-<p align="center">
-  <a href="#">
-    <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.classic.svg" width="100%" alt="Profile Header" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.classic.svg" width="100%" alt="Profile Header" /></a>
+    </td>
+  </tr>
+</table>
 
 <!-- 2. BARIS TENGAH: 2 KOLOM SEJAJAR -->
 <table>
@@ -34,12 +36,8 @@ Full Stack Web & Mobile Developer specializing in enterprise operational systems
 <!-- 3. TECH STACK & TOPICS -->
 <table>
   <tr>
-      <td width="200%" valign="top">
-        <p align="center">
-          <a href="#">
-            <img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.topics.icons.svg" width="100%" alt="Starred Topics & Tech Stack" />
-          </a>
-        </p>
-      </td>
+    <td width="100%" valign="top">
+      <a href="#"><img src="https://raw.githubusercontent.com/julrivaldo/julrivaldo/main/metrics.plugin.topics.icons.svg" width="100%" alt="Starred Topics & Tech Stack" /></a>
+    </td>
   </tr>
 </table>
